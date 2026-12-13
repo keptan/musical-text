@@ -155,7 +155,7 @@ export class SentenceHighlighterSettingTab extends PluginSettingTab {
 
 		new Setting(containerEl)
 			.setName("Sentence marking style")
-			.setDesc("Choose how sentences are visually marked")
+			.setDesc("Choose None to hide inline styling while using scrollbar markers.")
 			.addDropdown((dropdown) => {
 				dropdown.addOption(
 					SentenceMarkingStyle.HIGHLIGHTING,
@@ -169,6 +169,7 @@ export class SentenceHighlighterSettingTab extends PluginSettingTab {
 					SentenceMarkingStyle.COLOR_UNDERLINING,
 					"Color underlining",
 				);
+				dropdown.addOption(SentenceMarkingStyle.NONE, "None");
 				dropdown
 					.setValue(this.plugin.settings.markingStyle)
 					.onChange(async (value) => {

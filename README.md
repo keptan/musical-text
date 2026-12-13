@@ -31,7 +31,7 @@ When we write, we often forget text has rhythm. Poetry and music incorporate rhy
 
 You can customize the plugin in Settings → Musical Text:
 
-- Choose a marking style between highlighting, underlining, and text color
+- Choose highlighting, underlining, or text color. For scrollbar markers alone, select **None** and enable **Scrollbar markers**.
 - Enable **Scrollbar markers** to see sentence length colors across the whole note while highlighting is active. When sentences share a spot, the longest length category sets the color.
 - Enable **Fill gaps between scrollbar markers** to color each gap using the nearest marker.
 - Hide status bar button

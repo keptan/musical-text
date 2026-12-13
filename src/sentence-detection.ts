@@ -4,7 +4,7 @@
 
 import { RangeSet, RangeSetBuilder } from "@codemirror/state";
 import { Decoration } from "@codemirror/view";
-import { MusicalTextSettings, MarkdownListMarkerResult } from "./types";
+import { MusicalTextSettings, MarkdownListMarkerResult, SentenceMarkingStyle } from "./types";
 
 /**
  * Creates sentence highlighting decorations for text.
@@ -15,6 +15,8 @@ export function computeDecorations(
 	settings: MusicalTextSettings,
 	offset = 0,
 ): RangeSet<Decoration> {
+	if (settings.markingStyle === SentenceMarkingStyle.NONE) return RangeSet.empty;
+
 	const builder = new RangeSetBuilder<Decoration>();
 	for (const { from, to, className } of sentenceRanges(text, settings)) {
 		builder.add(from + offset, to + offset, Decoration.mark({ class: className }));

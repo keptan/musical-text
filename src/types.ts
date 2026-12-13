@@ -6,6 +6,7 @@
  * Enum for different sentence marking styles
  */
 export enum SentenceMarkingStyle {
+	NONE = "none",
 	HIGHLIGHTING = "highlighting",
 	TEXT_COLOR = "textColor",
 	COLOR_UNDERLINING = "colorUnderlining",
